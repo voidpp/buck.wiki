@@ -32,3 +32,8 @@ logger:
       propagate: true
   version: 1
 ```
+### Install system requirements 
+* postgresql
+* redis
+
+
