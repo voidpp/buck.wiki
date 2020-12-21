@@ -36,5 +36,5 @@ logger:
       propagate: true
   version: 1
 ```
-
+* test the install: `uvicorn buck.app:app --host 0.0.0.0 --port 9000`
 
