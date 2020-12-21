@@ -9,6 +9,10 @@
 * `virtualenv /var/www/buck`
 * `source /var/www/buck/bin/activate`
 
+### Install system requirements 
+* postgresql (and create user, db, etc..)
+* redis
+
 ### Install claude
 * `pip install buck`
 * example config:
@@ -32,8 +36,5 @@ logger:
       propagate: true
   version: 1
 ```
-### Install system requirements 
-* postgresql
-* redis
 
 
