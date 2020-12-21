@@ -38,3 +38,19 @@ logger:
 ```
 * test the install: `uvicorn buck.app:app --host 0.0.0.0 --port 9000`
 
+
+### Systemd service for web
+* make writable `/var/www/buck/` by the www-data user (`chown www-data /var/www/buck/`)
+* create systemd service file `/etc/systemd/system/buck.service` with this content:
+```systemd
+[Unit]
+Description=Buck web service
+After=network.target
+StartLimitIntervalSec=0
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+User=www-data
+ExecStart=/var/www/buck/bin/uvicorn buck.app:app --host 0.0.0.0 --port 9000
+
