@@ -11,7 +11,7 @@
 
 ### Install claude
 * `pip install buck`
-example config
+* example config:
 ```yaml
 database: postgresql+asyncpg://user:pass@host/name
 redis: redis://localhost:6379/1
