@@ -52,7 +52,7 @@ Type=simple
 Restart=always
 RestartSec=1
 User=www-data
-ExecStart=/var/www/buck/bin/uvicorn buck.app:app --workers 4 --host 0.0.0.0 --port 9000
+ExecStart=/var/www/buck/bin/uvicorn buck.app:app --workers 4 --port 9000
 
 [Install]
 WantedBy=multi-user.target
