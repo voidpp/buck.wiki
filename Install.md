@@ -39,9 +39,12 @@ logger:
 * test the install: `uvicorn buck.app:app --host 0.0.0.0 --port 9000`
 
 
-### Systemd service for web
+### Systemd services
 * make writable `/var/www/buck/` by the www-data user (`chown www-data /var/www/buck/`)
-* create systemd service file `/etc/systemd/system/buck.service` with this content:
+
+
+### Web
+* create systemd service file `/etc/systemd/system/buck-web.service` with this content:
 ```systemd
 [Unit]
 Description=Buck web service
@@ -53,6 +56,25 @@ Restart=always
 RestartSec=1
 User=www-data
 ExecStart=/var/www/buck/bin/uvicorn buck.app:app --workers 4 --port 9000
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
+### Celery
+* create systemd service file `/etc/systemd/system/buck-celery.service` with this content:
+```systemd
+[Unit]
+Description=Buck celery service
+After=network.target
+StartLimitIntervalSec=0
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+User=www-data
+ExecStart=/var/www/buck/bin/celery -A buck.celery.app worker --loglevel=info --statedb=/var/www/buck/celery.state
 
 [Install]
 WantedBy=multi-user.target
