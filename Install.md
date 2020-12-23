@@ -2,16 +2,14 @@
 
 * python v3.9
 * virtualenv (optional, but recommended)
+* postgresql (and create user, db, etc..)
+* redis
 
 ### Create virtualenv (optional)
 * `sudo pip install virtualenv`
 * pick some folder for the virtualenv's files (eg /var/www/buck)
 * `virtualenv /var/www/buck`
 * `source /var/www/buck/bin/activate`
-
-### Install system requirements 
-* postgresql (and create user, db, etc..)
-* redis
 
 ### Install claude
 * `pip install buck`
