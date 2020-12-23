@@ -34,6 +34,7 @@ logger:
       propagate: true
   version: 1
 ```
+* TODO: alembic (read db from config instead of alembic.ini)
 * test the install: `uvicorn buck.app:app --host 0.0.0.0 --port 9000`
 
 
