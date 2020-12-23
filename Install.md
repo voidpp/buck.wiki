@@ -12,7 +12,7 @@
 * `source /var/www/buck/bin/activate`
 
 ### Install claude
-* `pip install buck`
+* `TODO`
 * example config:
 ```yaml
 database: postgresql+asyncpg://user:pass@host/name
