@@ -60,6 +60,10 @@ ExecStart=/var/www/buck/bin/uvicorn buck.app:app --workers 4 --port 9000
 WantedBy=multi-user.target
 ```
 
+* start: `systemctl start buck-web`
+* automatically get it to start on boot `systemctl enable buck-web`
+* Follow logs: `journalctl -u buck-web.service -f`
+
 
 ### Celery
 * create systemd service file `/etc/systemd/system/buck-celery.service` with this content:
