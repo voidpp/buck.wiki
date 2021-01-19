@@ -34,7 +34,7 @@ logger:
       propagate: true
   version: 1
 ```
-* TODO: alembic (read db from config instead of alembic.ini)
+* TODO: alembic
 * test the install: `uvicorn buck.app:app --host 0.0.0.0 --port 9000`
 
 
@@ -54,6 +54,7 @@ Type=simple
 Restart=always
 RestartSec=1
 User=www-data
+Environment=BUCK_CONFIG_FOLDER=/etc
 ExecStart=/var/www/buck/bin/uvicorn buck.app:app --workers 4 --port 9000
 
 [Install]
@@ -77,6 +78,7 @@ Type=simple
 Restart=always
 RestartSec=1
 User=www-data
+Environment=BUCK_CONFIG_FOLDER=/etc
 ExecStart=/var/www/buck/bin/celery -A buck.celery.app worker --loglevel=info --statedb=/var/www/buck/celery.state
 
 [Install]
