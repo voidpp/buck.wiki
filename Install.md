@@ -13,7 +13,7 @@
 
 ### Install buck
 * `TODO` (at this moment: clone this repo, build, copy the dist to the target system, and install)
-* example config: [[Example-config]]
+* put the [[example config|Example-config]] to `/etc/buck.yaml`
 * update database:
 ```bash
 cd /var/www/buck/lib/python3.9/site-packages/buck
