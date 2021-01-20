@@ -11,7 +11,7 @@
 * `virtualenv /var/www/buck`
 * `source /var/www/buck/bin/activate`
 
-### Install claude
+### Install buck
 * `TODO`
 * example config:
 ```yaml
@@ -34,7 +34,11 @@ logger:
       propagate: true
   version: 1
 ```
-* TODO: alembic
+* update database:
+```bash
+cd /var/www/buck/lib/python3.9/site-packages/buck
+alembic upgrade head
+```
 * test the install: `uvicorn buck.app:app --host 0.0.0.0 --port 9000`
 
 
