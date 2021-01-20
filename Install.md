@@ -13,27 +13,7 @@
 
 ### Install buck
 * `TODO` (at this moment: clone this repo, build, copy the dist to the target system, and install)
-* example config:
-```yaml
-database: postgresql+asyncpg://user:pass@host/name
-redis: redis://localhost:6379/1
-logger:
-  disable_existing_loggers: false
-  formatters:
-    standard:
-      format: '%(asctime)s - %(levelname)s - %(filename)s:%(lineno)s: %(message)s'
-  handlers:
-    console:
-      class: logging.StreamHandler
-      formatter: standard
-      level: DEBUG
-  loggers:
-    buck:
-      handlers: [console]
-      level: DEBUG
-      propagate: true
-  version: 1
-```
+* example config: [[Example-config]]
 * update database:
 ```bash
 cd /var/www/buck/lib/python3.9/site-packages/buck
