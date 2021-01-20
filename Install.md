@@ -85,14 +85,5 @@ ExecStart=/var/www/buck/bin/celery -A buck.celery.app worker --loglevel=info --s
 WantedBy=multi-user.target
 ```
 
+https://github.com/voidpp/buck/wiki/Raspberry-specific-steps
 
-### Start the dashboard on raspberry pi on start
-file: `/home/pi/.config/lxsession/LXDE-pi/autostart`
-
-content:
-```
-@xset s off
-@xset -dpms
-@xset s noblank
-@chromium-browser --kiosk --app=http://localhost:9000/
-```
