@@ -85,5 +85,6 @@ ExecStart=/var/www/buck/bin/celery -A buck.celery.app worker --loglevel=info --s
 WantedBy=multi-user.target
 ```
 
-https://github.com/voidpp/buck/wiki/Raspberry-specific-steps
+### Raspberry specific steps
+[[Raspberry-specific-steps]]
 
