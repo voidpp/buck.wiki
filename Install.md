@@ -12,7 +12,7 @@
 * `source /var/www/buck/bin/activate`
 
 ### Install buck
-* `TODO`
+* `TODO` (at this moment: clone this repo, build, copy the dist to the target system, and install)
 * example config:
 ```yaml
 database: postgresql+asyncpg://user:pass@host/name
