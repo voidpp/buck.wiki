@@ -4,6 +4,10 @@
 echo 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rules
 ```
 
+## Read CPU temp
+```bash
+usermod -a www-data -G gpio
+```
 
 ## Start the app on start
 file: `/home/pi/.config/lxsession/LXDE-pi/autostart`
