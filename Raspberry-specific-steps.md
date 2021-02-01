@@ -40,3 +40,5 @@ ExecStart=/var/www/buck/bin/auto-rpi-backlight
 WantedBy=multi-user.target
 ```
 * automatically get it to start on boot `systemctl enable buck-auto-backlight`
+* `usermod -a www-data -G i2c`
+* `systemctl start buck-auto-backlight`
