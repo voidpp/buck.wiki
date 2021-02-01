@@ -19,3 +19,23 @@ content:
 @xset s noblank
 @chromium-browser --kiosk --app=http://localhost:9000/
 ```
+
+
+## Auto backlight
+* create systemd service file `/etc/systemd/system/buck-auto-backlight.service` with this content:
+```systemd
+[Unit]
+Description=Buck RPi auto backlight service
+After=network.target
+StartLimitIntervalSec=0
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+User=www-data
+Environment=BUCK_CONFIG_FOLDER=/etc
+ExecStart=/var/www/buck/bin/auto-rpi-backlight
+
+[Install]
+WantedBy=multi-user.target
+```
