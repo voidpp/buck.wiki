@@ -39,3 +39,4 @@ ExecStart=/var/www/buck/bin/auto-rpi-backlight
 [Install]
 WantedBy=multi-user.target
 ```
+* automatically get it to start on boot `systemctl enable buck-auto-backlight`
