@@ -33,7 +33,7 @@ Type=simple
 Restart=always
 RestartSec=1
 User=www-data
-Environment=BUCK_CONFIG_FOLDER=/etc
+Environment=BUCK_CONFIG_FILE=/etc/buck.yaml
 ExecStart=/var/www/buck/bin/auto-rpi-backlight
 
 [Install]
