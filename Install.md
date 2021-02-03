@@ -38,7 +38,7 @@ Type=simple
 Restart=always
 RestartSec=1
 User=www-data
-Environment=BUCK_CONFIG_FOLDER=/etc
+Environment=BUCK_CONFIG_FILE=/etc/buck.yaml
 ExecStart=/var/www/buck/bin/uvicorn buck.app:app --workers 4 --port 9000
 
 [Install]
@@ -62,7 +62,7 @@ Type=simple
 Restart=always
 RestartSec=1
 User=www-data
-Environment=BUCK_CONFIG_FOLDER=/etc
+Environment=BUCK_CONFIG_FILE=/etc/buck.yaml
 ExecStart=/var/www/buck/bin/celery -A buck.celery.app worker --loglevel=info --statedb=/var/www/buck/celery.state
 
 [Install]
