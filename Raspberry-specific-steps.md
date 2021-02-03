@@ -17,7 +17,7 @@ content:
 @xset s off
 @xset -dpms
 @xset s noblank
-@chromium-browser --kiosk --app=http://localhost:9000/
+@chromium-browser --kiosk --app=http://localhost:9000/rpi-kiosk
 ```
 
 
