@@ -20,7 +20,10 @@ sounds:
     title: That was quick
   - filename: theres-a-fire-somewhere-87.mp3
     title: There's a fire somewhere
-claude-api-url: http://claude.local/api/ # optional
+weather:
+  type: claude
+  config:
+    api_url: http://claude.local/api/
 backlight-sysfs-path: /sys/class/backlight/rpi_backlight/ # ":emulator:" for testing
 logger:
   disable_existing_loggers: false
